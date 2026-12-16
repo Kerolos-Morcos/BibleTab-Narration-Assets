@@ -1,0 +1,13 @@
+{
+  "artifact": "tiny-voca-arabic-v2.1",
+  "upstreamRevision": "8562a4eabc31f6d01f3c65ac96df4ad9f6af254b",
+  "releaseTag": "tiny-voca-arabic-v2.1-r8562a4eabc31f6d01f3c65ac96df4ad9f6af254b",
+  "repository": "Kerolos-Morcos/BibleTab-Narration-Assets",
+  "assetFileName": "tiny-voca-arabic-v2.1-8562a4eabc31f6d01f3c65ac96df4ad9f6af254b.onnx",
+  "bytes": 21374796,
+  "sha256": "5e4d26c9188345142080dd84f1382678e8ec066798bdf36607a42ad23ab2d1ca",
+  "license": "Apache-2.0, declared at the pinned upstream revision",
+  "upstreamModelCard": "https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1/tree/8562a4eabc31f6d01f3c65ac96df4ad9f6af254b",
+  "proposedDownloadUrl": "https://github.com/Kerolos-Morcos/BibleTab-Narration-Assets/releases/download/tiny-voca-arabic-v2.1-r8562a4eabc31f6d01f3c65ac96df4ad9f6af254b/tiny-voca-arabic-v2.1-8562a4eabc31f6d01f3c65ac96df4ad9f6af254b.onnx",
+  "notice": "Generated speech is synthetic; see NOTICE.md and MODEL_CARD.md."
+}
