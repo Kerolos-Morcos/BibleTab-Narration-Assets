@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Bible Tab – Sar Gadidan</title>
+<style>
+:root{color-scheme:light dark}body{max-width:58rem;margin:2rem auto;padding:0 1rem;font:1rem/1.65 system-ui,sans-serif}h1,h2{line-height:1.25}nav{display:flex;gap:1rem;flex-wrap:wrap;border-bottom:1px solid #888;padding-bottom:.8rem}.policy{margin-block:2rem 4rem}.policy[dir=rtl]{text-align:right}code{overflow-wrap:anywhere}a{color:#1476ad}li{margin:.35rem 0}
+</style>
+</head>
+<body>
+<nav aria-label="Language"><a href="#en">English</a><a href="#ar" lang="ar" dir="rtl">العربية</a></nav>
+<main>
+<section id="en" class="policy" lang="en">
+<h1>Privacy Policy</h1>
+<p><strong>Bible Tab – Sar Gadidan</strong><br>Last updated 18 December 2026. This policy describes the current extension data practices as of the date above. It must be updated whenever data practices change.</p>
+<h2>Who publishes the extension</h2>
+<p>Bible Tab – Sar Gadidan is published under the Sar Gadidan Band name. The extension does not require an account. For privacy questions, use the <a href="https://linktr.ee/SarGadidanBand" rel="noopener noreferrer">official Sar Gadidan Band contact links</a>. That contact page is operated by Linktree and opens only when you follow the link.</p>
+<h2>Information stored on your device</h2>
+<p>The extension stores settings and interface choices, the selected Bible edition, shortcuts, favorites, selected topics, reading position and plan progress, and accessibility or appearance preferences in browser extension storage. Personal background images are processed on the device and stored in IndexedDB. The downloaded Arabic narration model is stored in IndexedDB after it passes the expected byte-length and SHA-256 checks. The Arabic Van Dyck and English WEB Scripture files, fonts, bundled photographs, and piano audio are packaged with the extension and work offline.</p>
+<p>If you export a backup, the browser saves the file to a location you choose. A full backup can include settings, reading data, shortcuts, and personal or compatible legacy images. The extension does not upload the backup. You decide whether to share or store the exported file elsewhere.</p>
+<h2>Optional import of most-visited sites</h2>
+<p>If you choose the most-visited-sites import control and grant Chrome's optional <code>topSites</code> permission, the extension reads the titles and URLs returned by Chrome's most-visited-sites API to create shortcuts. It does not read your full browsing history or inspect pages you visit. Imported entries remain local and are excluded from the extension's Chrome Sync payload. A backup you explicitly export may contain those shortcuts.</p>
+<h2>Optional Chrome Sync</h2>
+<p>When you enable the extension's Sync setting, a limited set of text preferences and reading data is written through <code>chrome.storage.sync</code>. This can include appearance and typography choices, interface and Bible edition, shortcuts other than imported most-visited entries, favorites, current reading position, reading-plan state, topics, and selected playback preferences. Google provides Chrome Sync and handles the synced values under Google's applicable terms and privacy information. Personal background images, the cached narration model, bundled Scripture, bundled photographs, and audio files are not synchronized. Turning Sync off stops future writes by the extension. Previously synced values may remain in your Chrome account until removed using Chrome's Sync or account controls.</p>
+<h2>Network requests and service providers</h2>
+<ul>
+<li><strong>YouTube.</strong> The extension requests public RSS feed metadata for the Sar Gadidan Band channel when installed, when the browser starts, and on an approximately 15-minute alarm while the browser is running. It stores feed items locally to show an in-page announcement. It sends no reading data or personal content in that feed request. YouTube receives ordinary connection and request metadata. Choosing Watch opens YouTube.</li>
+<li><strong>GitHub Releases.</strong> Arabic narration is optional. After you press Play, accept the model-download prompt, and grant the requested optional host access, the extension downloads the pinned 21,374,796-byte Tiny Voca Arabic v2.1 ONNX model from the versioned <a href="https://github.com/Kerolos-Morcos/BibleTab-Narration-Assets/releases/tag/tiny-voca-arabic-v2.1-r8562a4eabc31f6d01f3c65ac96df4ad9f6af254b" rel="noopener noreferrer">GitHub Release</a>. GitHub redirects the asset request to <code>release-assets.githubusercontent.com</code>. The extension checks its expected size and SHA-256 before caching it in IndexedDB. The inference runtime is packaged locally. The verse text is processed on your device and is not sent to GitHub or the model publisher. GitHub and the asset host may receive ordinary network metadata, such as the IP address and request headers. No model download or inference is started by opening a New Tab.</li>
+<li><strong>Google Search.</strong> If you submit a search from the New Tab search field, the browser opens Google Search with the query you entered. Google receives that query and the ordinary connection data needed to serve the request. The extension does not store the submitted query.</li>
+<li><strong>Other links.</strong> Links to YouTube, Linktree, the model information page, Scripture sources, photo sources, and license pages open only when you choose them. The destination provider then receives the request from your browser and its own policies apply.</li>
+</ul>
+<h2>Clipboard and local audio</h2>
+<p>The Copy command writes the selected verse and reference to the clipboard after you choose Copy. The extension does not read clipboard contents. Arabic narration is generated locally from Scripture text. English narration uses a compatible English voice supplied by your device when available. The optional piano track is bundled and loaded only when you enable it. Audio text and generated audio are not sent to a remote speech service.</p>
+<p>Share as Image is rendered on your device. If you choose to download it, copy it, or send it with your device's share sheet, the image is handled locally until you select a destination. The destination you choose receives the image and applies its own privacy practices. The extension does not send the image to a sharing service on its own.</p>
+<h2>Data use and sharing</h2>
+<p>The developer does not operate an account or analytics server that receives your reading history, favorites, uploaded images, or Scripture text. The sharing described above is limited to the services needed for the feature you choose: Chrome Sync when enabled, Google when you submit a search, and the public YouTube or GitHub requests. We do not sell user data, use it for advertising, or use it for creditworthiness decisions. We do not access cookies, the contents of other websites, or all-site browsing activity. Most-visited-site information is accessed only after your explicit import action and optional permission, and is used only to create shortcuts.</p>
+<p><strong>Limited Use statement.</strong> The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. The extension uses browser-provided data only for its described user-facing features and does not sell it or use it for unrelated purposes.</p>
+<h2>Retention and deletion</h2>
+<p>Local preferences, shortcuts, reading data, images, and the cached model remain in extension storage until you remove them or clear the extension's browser data. This version does not provide a separate in-app control to delete only the narration model. Removing or clearing extension data can also remove your settings and reading data, so export a backup first if you need one. Chrome Sync values may need to be removed separately through Chrome's Sync or account controls. Network providers handle their connection logs under their own policies. The extension does not control those providers' retention.</p>
+<h2>Changes and contact</h2>
+<p>This policy must be revised before release whenever the extension adds a data flow, permission, or service. For questions, use the <a href="https://linktr.ee/SarGadidanBand" rel="noopener noreferrer">official contact links</a>.</p>
+</section>
+<section id="ar" class="policy" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية</h1>
+<p><strong>الكتاب المقدس – صار جديدًا</strong><br>آخر تحديث: ١٨ ديسمبر ٢٠٢٦. تصف هذه السياسة ممارسات البيانات الحالية للإضافة، ويجب تحديثها عند تغييرها.</p>
+<h2>ناشر الإضافة</h2>
+<p>تُنشر الإضافة باسم فريق صار جديدًا، ولا تتطلب إنشاء حساب. للاستفسارات المتعلقة بالخصوصية، استخدم <a href="https://linktr.ee/SarGadidanBand" rel="noopener noreferrer">روابط التواصل الرسمية لفريق صار جديدًا</a>. تدير Linktree صفحة التواصل، ولا تُفتح إلا عند اختيار الرابط.</p>
+<h2>المعلومات المحفوظة على جهازك</h2>
+<p>تحفظ الإضافة الإعدادات واختيارات الواجهة ونسخة الكتاب المحددة والاختصارات والآيات المفضلة والموضوعات المختارة وموضع القراءة وتقدم خطط القراءة وتفضيلات المظهر وإمكانية الوصول في مساحة تخزين الإضافة داخل المتصفح. تُعالج الخلفيات الشخصية على الجهاز وتُحفظ في IndexedDB. وبعد اجتياز فحوص الحجم المتوقع وبصمة SHA-256، يُحفظ نموذج القراءة العربية في IndexedDB. وتأتي نصوص فاندايك العربية وWEB الإنجليزية والخطوط والصور وموسيقى البيانو ضمن ملفات الإضافة وتعمل دون اتصال.</p>
+<p>إذا صدّرت نسخة احتياطية، يحفظ المتصفح الملف في الموقع الذي تختاره. قد تضم النسخة الكاملة الإعدادات وبيانات القراءة والاختصارات والصور الشخصية أو الصور القديمة المتوافقة. لا ترفع الإضافة النسخة الاحتياطية. أنت من يقرر إن كنت ستشارك الملف أو تحفظه في مكان آخر.</p>
+<h2>استيراد المواقع الأكثر زيارة اختياريًا</h2>
+<p>إذا اخترت زر استيراد المواقع الأكثر زيارة ومنحت إذن Chrome الاختياري <code>topSites</code>، تقرأ الإضافة العناوين والروابط التي يعيدها Chrome من واجهة المواقع الأكثر زيارة لتنشئ اختصارات. لا تقرأ سجل التصفح الكامل ولا تفحص الصفحات التي تزورها. تبقى المواقع المستوردة محلية وتُستثنى من بيانات مزامنة Chrome التي ترسلها الإضافة. وقد تتضمنها نسخة احتياطية تصدّرها بنفسك.</p>
+<h2>مزامنة Chrome الاختيارية</h2>
+<p>عند تفعيل إعداد المزامنة في الإضافة، تُكتب مجموعة محدودة من التفضيلات النصية وبيانات القراءة عبر <code>chrome.storage.sync</code>. قد تشمل اختيارات المظهر والخط، ولغة الواجهة ونسخة الكتاب، والاختصارات عدا المواقع المستوردة من قائمة الأكثر زيارة، والمفضلة وموضع القراءة الحالي وحالة خطة القراءة والموضوعات وبعض تفضيلات التشغيل. توفر Google خدمة Chrome Sync وتعالج القيم المتزامنة وفق شروطها ومعلومات الخصوصية المطبقة. لا تُزامن الصور الشخصية أو نموذج القراءة المخزن أو نصوص الكتاب أو الصور أو ملفات الصوت المضمنة. يؤدي إيقاف المزامنة إلى وقف الكتابات المستقبلية من الإضافة. وقد تبقى القيم التي سبق مزامنتها في حساب Chrome إلى أن تحذفها من إعدادات المزامنة أو الحساب.</p>
+<h2>طلبات الشبكة ومزودو الخدمات</h2>
+<ul>
+<li><strong>YouTube.</strong> تطلب الإضافة بيانات RSS العامة لقناة فريق صار جديدًا عند تثبيتها وعند بدء المتصفح وبمؤقت يقارب ١٥ دقيقة أثناء تشغيل المتصفح. تحفظ عناصر الموجز محليًا لعرض تنبيه داخل الصفحة. لا ترسل طلبات الموجز بيانات القراءة أو المحتوى الشخصي. يتلقى YouTube بيانات الاتصال والطلب المعتادة. يفتح زر المشاهدة YouTube عند اختياره.</li>
+<li><strong>GitHub Releases.</strong> القراءة العربية اختيارية. بعد ضغط تشغيل والموافقة على رسالة تنزيل النموذج ومنح إذن الاتصال الاختياري المطلوب، تنزّل الإضافة نموذج Tiny Voca Arabic v2.1 بصيغة ONNX، وحجمه 21,374,796 بايت، من <a href="https://github.com/Kerolos-Morcos/BibleTab-Narration-Assets/releases/tag/tiny-voca-arabic-v2.1-r8562a4eabc31f6d01f3c65ac96df4ad9f6af254b" rel="noopener noreferrer">إصدار GitHub ذي النسخة المحددة</a>. يوجّه GitHub طلب الملف إلى <code>release-assets.githubusercontent.com</code>. تتحقق الإضافة من الحجم المتوقع وبصمة SHA-256 قبل حفظه في IndexedDB. ومحرك الاستدلال مضمّن محليًا. يعالج الجهاز نص الآية ولا يُرسل النص إلى GitHub أو ناشر النموذج. قد يتلقى GitHub ومستضيف الملف بيانات اتصال معتادة مثل عنوان IP وترويسات الطلب. لا يبدأ التنزيل أو توليد الصوت عند فتح تبويب جديد.</li>
+<li><strong>بحث Google.</strong> إذا أرسلت البحث من حقل البحث في التبويب الجديد، يفتح المتصفح بحث Google مع العبارة التي أدخلتها. تتلقى Google عبارة البحث وبيانات الاتصال المعتادة اللازمة للخدمة. لا تحفظ الإضافة عبارة البحث.</li>
+<li><strong>روابط أخرى.</strong> لا تُفتح روابط YouTube وLinktree وصفحة معلومات النموذج ومصادر الكتاب والصور وصفحات التراخيص إلا عند اختيارها. يتلقى الموقع المستهدف الطلب من متصفحك وتسري سياساته الخاصة.</li>
+</ul>
+<h2>الحافظة والصوت المحلي</h2>
+<p>يكتب أمر النسخ الآية المحددة ومرجعها إلى الحافظة بعد اختيارك للنسخ، ولا تقرأ الإضافة محتويات الحافظة. يُولّد الصوت العربي محليًا انطلاقًا من نص الكتاب. ويستخدم الصوت الإنجليزي صوتًا إنجليزيًا متوافقًا يوفره جهازك عند توفره. وموسيقى البيانو اختيارية ومضمّنة ولا تُحمّل إلا عند تفعيلها. لا يُرسل نص الآية أو الصوت الناتج إلى خدمة نطق بعيدة.</p>
+<p>تُنشأ صورة المشاركة على جهازك. إذا اخترت تنزيلها أو نسخها أو إرسالها عبر قائمة المشاركة في جهازك، تبقى الصورة محلية إلى أن تختار وجهة. تتلقى الوجهة التي تختارها الصورة وتطبق ممارسات الخصوصية الخاصة بها. لا ترسل الإضافة الصورة إلى خدمة مشاركة من تلقاء نفسها.</p>
+<h2>استخدام البيانات ومشاركتها</h2>
+<p>لا يدير المطور خادم حسابات أو تحليلات يستقبل سجل قراءتك أو المفضلة أو الصور التي رفعتها أو نصوص الكتاب. تقتصر المشاركة المذكورة أعلاه على الخدمات اللازمة للميزة التي تختارها: Chrome Sync عند تفعيله، وGoogle عند إرسال البحث، وطلبات YouTube العامة أو تنزيل GitHub. لا نبيع بيانات المستخدم ولا نستخدمها للإعلانات أو لتقييم الجدارة الائتمانية. لا نصل إلى ملفات الارتباط أو محتوى المواقع الأخرى أو نشاط التصفح في جميع المواقع. ولا نصل إلى قائمة المواقع الأكثر زيارة إلا بعد فعل الاستيراد الصريح ومنح الإذن الاختياري، ونستخدمها لإنشاء الاختصارات فقط.</p>
+<p><strong>بيان الاستخدام المحدود.</strong> يلتزم استخدام المعلومات الواردة من واجهات Google بسياسة بيانات مستخدمي Chrome Web Store، بما في ذلك متطلبات الاستخدام المحدود. وتستخدم الإضافة بيانات المتصفح فقط للميزات الظاهرة الموصوفة، ولا تبيعها ولا تستخدمها لأغراض غير مرتبطة بها.</p>
+<h2>الاحتفاظ بالبيانات وحذفها</h2>
+<p>تبقى التفضيلات والاختصارات وبيانات القراءة والصور والنموذج المخزن في مساحة الإضافة إلى أن تحذفها أو تمسح بيانات الإضافة في المتصفح. لا توفر هذه النسخة زرًا داخل التطبيق لحذف نموذج القراءة وحده. قد يؤدي حذف بيانات الإضافة أو إزالتها إلى حذف الإعدادات وبيانات القراءة أيضًا، لذلك صدّر نسخة احتياطية أولًا إن كنت تحتاجها. وقد يلزم حذف قيم Chrome Sync بشكل منفصل من إعدادات المزامنة أو الحساب. يتعامل مزودو الشبكة مع سجلات الاتصال وفق سياساتهم، ولا يتحكم المطور بمدة احتفاظهم بها.</p>
+<h2>التغييرات والتواصل</h2>
+<p>يجب تحديث هذه السياسة قبل الإصدار إذا أضيف تدفق بيانات أو إذن أو مزود خدمة. للاستفسار، استخدم <a href="https://linktr.ee/SarGadidanBand" rel="noopener noreferrer">روابط التواصل الرسمية</a>.</p>
+</section>
+</main>
+</body>
+</html>
+
+
